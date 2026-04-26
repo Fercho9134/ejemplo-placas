@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+ultralytics
+pillow
+numpy
+paddlepaddle
+paddleocr
+motor
+opencv-python-headless
